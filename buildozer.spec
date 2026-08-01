@@ -5,7 +5,7 @@ package.domain = org.salatlock
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0.0
-requirements = python3,kivy,requests,geopy,plyer
+requirements = python3,kivy==2.3.0,requests,geopy,plyer
 orientation = portrait
 android.permissions = INTERNET
 android.api = 33
